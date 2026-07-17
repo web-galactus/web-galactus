@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Danish</h1>
 <h3 align="center">A passionate "Artificial Intelligence And Data Science Enthusiast"</h3>
 
-- 🌱 I’m currently learning **I am pursuing b.tech in Artificial Intelligence And Data Science.**
+- 🌱 currently  **I am pursuing b.tech in Artificial Intelligence And Data Science.**
 
 - 📫 How to reach me **danishshaikh4176@gmail.com**
 
