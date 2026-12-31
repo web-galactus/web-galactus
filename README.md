@@ -16,7 +16,7 @@
 ## 📄 My Resume
 
 <p align="center">
-  <a href="./my_resume.pdf" download>
+  <a href="./My_resume.pdf" download>
     <img src="https://img.shields.io/badge/Download_My_Resume-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download My Resume"/>
   </a>
 </p>
